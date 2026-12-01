@@ -416,7 +416,7 @@
       <p class="meta">macOS 14+ (Apple Silicon) or Windows 10/11 (64-bit Intel/AMD) &middot; Live 12.3+ with Max for Live</p>
     </div>
     <figure class="device-frame" style="margin:0">
-      <img src="assets/device.jpg" width="617" height="378" alt="The Rekit device in Ableton Live: an Extract button, Kick Track and Every Pad toggles, and a status reading Done, 5 pads, 518 notes, 5 tracks.">
+      <img src="assets/device.jpg" width="618" height="384" alt="The Rekit device in Ableton Live: an Extract button, Kick Track, Every Pad and Other Track toggles, the My Samples button with its green light on, and a status reading Done, 5 pads, 3546 notes, 2 tracks.">
       <figcaption>Rekit in Live, after extracting a whole song.</figcaption>
     </figure>
   </div>
@@ -462,7 +462,7 @@
           </div>
         </div>
         <figure class="use-shot">
-          <img src="assets/use-first-device.png" width="1557" height="390" alt="Live's device view for the drum stem track: Rekit is the first and only device, with the empty 'Drop Audio Effects Here' area after it." loading="lazy">
+          <img src="assets/use-first-device.png" width="1568" height="382" alt="Live's device view for the drum stem track: Rekit is the first and only device, with the empty device chain after it." loading="lazy">
           <figcaption>Rekit as the first device on the drum stem's track.</figcaption>
         </figure>
       </div>
@@ -476,11 +476,11 @@
       <div class="use-step">
         <span class="num">3</span>
         <h3>Choose where the pads go</h3>
-        <p>Two switches, one choice: everything on one track, kicks on their own tracks, or every pad on its own track. Turning one on turns the other off, and the choice is saved with your set.</p>
+        <p>Two switches, one choice: everything on one track, kicks on their own tracks, or every pad on its own track. Turning one on turns the other off, and the choice is saved with your set. The third, <strong>Other Track</strong>, works with any of them: it adds an audio track with what the pads don't play, such as sweeps, crashes and fills.</p>
 
         <div class="option">
           <div class="option-text">
-            <img class="switch" src="assets/use-switch-none.png" width="586" height="115" alt="Rekit's switches with Kick Track and Every Pad both off." loading="lazy">
+            <img class="switch" src="assets/use-switch-none.png" width="589" height="114" alt="Rekit's switches with Kick Track and Every Pad both off." loading="lazy">
             <h4>Both off: one track</h4>
             <p>Every sound goes into one Drum Rack on a new track named Rekit, one pad per sound, named by what it is. Closed and open hats keep choking each other.</p>
           </div>
@@ -492,7 +492,7 @@
 
         <div class="option">
           <div class="option-text">
-            <img class="switch" src="assets/use-switch-kick.png" width="586" height="115" alt="Rekit's switches with Kick Track on and Every Pad off." loading="lazy">
+            <img class="switch" src="assets/use-switch-kick.png" width="589" height="114" alt="Rekit's switches with Kick Track on and Every Pad off." loading="lazy">
             <h4>Kick Track: kicks apart <span class="default">Default</span></h4>
             <p>Each kick gets its own track, right below the stem, for processing it separately: a Simpler with that kick's one-shot, playing on C3. Everything else stays in the Rekit Drum Rack.</p>
           </div>
@@ -504,7 +504,7 @@
 
         <div class="option">
           <div class="option-text">
-            <img class="switch" src="assets/use-switch-every.png" width="586" height="115" alt="Rekit's switches with Every Pad on and Kick Track off." loading="lazy">
+            <img class="switch" src="assets/use-switch-every.png" width="589" height="114" alt="Rekit's switches with Every Pad on and Kick Track off." loading="lazy">
             <h4>Every Pad: every sound apart</h4>
             <p>Every sound gets its own track, kicks first, then the rest. Each is a Simpler on C3 with its one-shot, so a sample you drop on it from your library sounds exactly as it does in the browser.</p>
           </div>
@@ -518,6 +518,19 @@
         <span class="num">4</span>
         <h3>Press Extract</h3>
         <p>The new tracks appear right below the stem, with clips at the same position and length as the audio clip (or in the same scene, in Session view). While it runs, Extract turns into Cancel.</p>
+      </div>
+
+      <div class="use-step use-split">
+        <div>
+          <span class="num">+</span>
+          <h3>Optional: name pads from your own samples <span class="default">New</span></h3>
+          <p>Click <strong>My Samples</strong> at the top right and choose a sample folder, such as your Sample Packs folder. Rekit learns what kicks, snares, claps, hats, rides and percs sound like in your library, so pads get named more accurately: on one-shots from sample packs it had never seen, 66% right instead of 56%.</p>
+          <p>The kind of each sample comes from its folder and file names (Kicks, Snare 03, OH...). Loops are skipped. The first time takes a few minutes for thousands of samples; after that only new ones are read. Click again to add another folder, or &times; to go back to Live's own library. Your files aren't touched.</p>
+        </div>
+        <figure class="use-shot">
+          <img src="assets/use-my-samples.png" width="618" height="384" alt="Rekit with the My Samples button lit green and a status reading Done: pad names now also learn from 5614 of your one-shots." loading="lazy" class="narrow">
+          <figcaption>After choosing a Sample Packs folder.</figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -685,6 +698,10 @@
       <details>
         <summary>Arrangement or Session view?</summary>
         <p>Both. In Arrangement view, what sits on the timeline between the clip's edges is analyzed, so split or trim out the part you want first (Cmd+E splits at the selection). In Session view it's the clip's loop, or its start and end markers when Loop is off. The new clip lands at the same position, or in the same scene.</p>
+      </details>
+      <details>
+        <summary>Can it learn from my own sample library?</summary>
+        <p>Yes: click <strong>My Samples</strong> and choose a folder. Pads are then named from Live's Core Library and up to 600 of each kind of one-shot in your folders, labeled by their folder and file names. It's optional: without it, Rekit names pads from Live's Core Library. A folder on an external drive works; while the drive is unplugged, it's skipped.</p>
       </details>
       <details>
         <summary>Where do the samples go?</summary>
